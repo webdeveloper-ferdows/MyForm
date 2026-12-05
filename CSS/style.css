@@ -1,3 +1,33 @@
+
+* body{
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
 .inputField {
     width: 100%;
-   }
+}
+
+h4 {
+    line-height: 1px;
+    color: #8e5801;
+}
+
+.middleSection div {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.btn input {
+    text-align: center;
+       width: 570px;
+       margin-top: 5px;
+       padding: 10px;
+       font-weight: 700;
+       font-size: medium;
+       background: #bba557;
+       
+}
+select {
+    width: 100%;
+    padding: 2px;
+    box-sizing: border-box;
+}

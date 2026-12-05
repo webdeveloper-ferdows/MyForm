@@ -1,56 +1,87 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title></title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="CSS/style.css">
-    </head>
-    <body>
-        <section>
-            <div style="display: flex; flex-direction: row; text-align: center; align-items: center; justify-content:center; gap: 100px;">
-                <h1>Admission Form</h1>
-                <img src="/photo/ferdowsahmmed.jpg" alt="" width="100px">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <section>
+        <div
+            style="display: flex; flex-direction: row; text-align: center; align-items: center; justify-content:center; gap: 100px;">
+            <div>
+                <h4>Type: New Application</h4>
+                <h4>Post name: Computer Operator</h4>
             </div>
-        </section>
-        <div style="display: flex;justify-content: center;">
-            <form action="" style="width: 500px; align-items: center;">
-                <label for="">Name</label> <br>
-                <input type="text" required class="inputField"> <br> <br>
-                <label for="">Father's Name</label> <br>
-                <input type="text" required class="inputField"> <br> <br>
-                <label for="">Mother's Name</label> <br>
-                <input type="text" class="inputField"> <br> <br>
-                <label for="email">Email</label> <br>
-                <input type="email" name="" id="" required class="inputField"> <br><br>
-                <label for="">Mobile Number</label> <br>
-                <input type="number" required class="inputField"> <br><br>
-                <label for="">Nationality</label> <br>
-                <input type="text" required class="inputField"> <br><br>
-                <label for="gender">Select your Gender</label> <br>
-                <input type="radio" name="gender" id="male" value="male" required>
-                <label for="male">Male</label> <br>
-                <input type="radio" name="gender" id="female" value="female" required>
-                <label for="female">Female</label> <br>
-                <input type="radio" name="gender" id="other" value="other" required>
-                <label for="other">Other</label> <br><br>
-               Select your division <br>
-               <select name="country" id="">
-                <option value="sylhet">Sylhet</option>
-                <option value="dhaka">Dhaka</option>
-                <option value="khulna">Khulna</option>
-                <option value="rangpur">Rangpur</option>
-               </select> <br><br>
-               <label for="">Upload your NID</label> <br>
-               <input type="file" name="" id=""> <br><br>
-               <label for="">Upload your Signature</label> <br>
-               <input type="file" name="" id=""> <br><br>
-               <input type="submit" name="submit" id="" class="inputField" style="background-color: rgb(152, 167, 12); padding: 5px; font-weight: 600; font-size: larger;">
-            </form>
+            <img src="/photo/ferdowsahmmed.jpg" alt="" width="100px">
         </div>
-      
-        <script src="" async defer></script>
-    </body>
+    </section>
+    <div style="display: flex;justify-content: center;">
+        <form action="" style="width: 560px; align-items: center;">
+            <label for="">Name</label> <br>
+            <input type="text" required class="inputField"> <br> <br>
+            <label for="">Father's Name</label> <br>
+            <input type="text" required class="inputField"> <br> <br>
+            <label for="">Mother's Name</label> <br>
+            <input type="text" class="inputField"> <br> <br>
+            <label for="email">Email</label> <br>
+            <input type="email" name="" id="" required class="inputField"> <br><br>
+            <label for="password">Password</label> <br>
+            <input type="password"  name="password"  pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" title="Must contain 8 characters, uppercase, lowercase, number and special character" required class="inputField"> <br><br>
+            <label for="">Mobile Number</label> <br>
+            <input type="tel" required class="inputField" pattern="01[3-9][0-9]{8}"  title="Enter a valid 11-digit Bangladesh mobile number"> <br><br>
+            <label for="">Nationality</label> <br>
+            <input type="text" required class="inputField"> <br><br>
+            <div class="middleSection" style="display: flex; flex-direction: row;">
+                <div>
+                    <label for="gender">Select your Gender</label> <br>
+                    <input type="radio" name="gender" id="male" value="male" required>
+                    <label for="male">Male</label> <br>
+                    <input type="radio" name="gender" id="female" value="female" required>
+                    <label for="female">Female</label> <br>
+                    <input type="radio" name="gender" id="other" value="other" required>
+                    <label for="other">Other</label> <br><br>
+                    Select your division <br>
+                    <select name="country" id="">
+                        <option value="select">Select</option>
+                        <option value="sylhet">Sylhet</option>
+                        <option value="dhaka">Dhaka</option>
+                        <option value="khulna">Khulna</option>
+                        <option value="rangpur">Rangpur</option>
+                    </select> <br><br>
+                    <label for="">Upload your NID</label> <br>
+                    <input type="file" name="" id=""> <br><br>
+                    <label for="">Upload your Signature</label> <br>
+                    <input type="file" name="" id=""> <br><br>
+                </div>
+                <div>
+                  Educational Qualification<br>
+                    <select name="country" id="">
+                        <option value="select">Select</option>
+                        <option value="msc">M.Sc</option>
+                        <option value="ba">BA</option>
+                        <option value="hsc">HSC</option>
+                        <option value="cse">CSE</option>
+                    </select> <br><br>
+                    <label for="">Upload your last certificate</label> <br>
+                    <input type="file" name="" id=""> <br><br>
+                    <label for="">Upload experience certificate</label> <br>
+                    <input type="file" name="" id=""> <br><br>
+                </div>
+            </div>
+            <div class="btn">
+                <input type="submit" name="" id="">
+            </div>
+           
+        </form>
+    </div>
+
+    <script src="" async defer></script>
+</body>
+
 </html>
